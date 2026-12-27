@@ -24,6 +24,7 @@ The design background shows up as infrastructure that's not just secure but revi
 | [FinTech-Guard-OS](https://github.com/luis-troccoli/fintech-guard-os) | Phase 3 — modular Azure architecture with FinOps guardrails | Terraform modules · Azure Budgets |
 | [FinTech-Guard-Native](https://github.com/luis-troccoli/gcp-fintech-guard-native) | The same baseline, ported to Google Cloud | Terraform · Secret Manager · Workload Identity Federation |
 | [ChessMate](https://github.com/luis-troccoli/chessmate) | Interactive chess platform with lessons, puzzles, and AI opponents powered by Chesster, a custom TypeScript engine | TypeScript · React · Vite · Node.js |
+| [FreeMove](https://github.com/luis-troccoli/freemove) | Free workouts for every age in English and Spanish — no account, no tracking, works offline | TypeScript · React · Vite · GitHub Actions |
 
 ---
 
