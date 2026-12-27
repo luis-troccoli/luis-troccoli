@@ -1,12 +1,12 @@
-﻿## Hi there ðŸ‘‹, I'm Luis â€” a web developer turned Cloud Security Engineer ðŸ”â˜ï¸
+## Hi there 👋, I'm Luis — a web developer turned Cloud Security Engineer 🔐☁️
 
-- ðŸ”­ Building Terraform security baselines across clouds â€” Azure âœ… Google Cloud âœ… AWS âœ…
-- ðŸ›¡ï¸ Pipelines where security scans **block** the merge, not just warn about it
-- ðŸ”‘ Zero static credentials â€” OIDC and Workload Identity Federation everywhere
-- ðŸš€ Check out [SolSOC](https://github.com/luis-troccoli/solsoc) â€” AI-powered SOC alert triage CLI, free and source-available
-- ðŸ’¬ Ask me about Terraform, IaC security guardrails, or FinOps budgeting
+- 🔭 Building Terraform security baselines across clouds — Azure ✅ Google Cloud ✅ AWS ✅
+- 🛡️ Pipelines where security scans **block** the merge, not just warn about it
+- 🔑 Zero static credentials — OIDC and Workload Identity Federation everywhere
+- 🚀 Check out [SolSOC](https://github.com/luis-troccoli/solsoc) — AI-powered SOC alert triage CLI, free and source-available
+- 💬 Ask me about Terraform, IaC security guardrails, or FinOps budgeting
 
-### ðŸ“• About me
+### 📕 About me
 
 I started in UX/UI design and web development, then spent the last 6+ years in cloud infrastructure, SOC operations and security automation. I build infrastructure-as-code where security and cost control are first-class requirements, not something bolted on the week before a compliance review: modular Terraform, default-deny networking out of the box, secrets in each platform's native vault, and CI/CD pipelines with a security gate that actually stops bad code.
 
@@ -14,20 +14,20 @@ I build the same baseline on more than one cloud to keep it portable instead of 
 
 The design background shows up as infrastructure that's not just secure but reviewable: clear module boundaries, no hidden defaults, nothing you need me in the room to understand.
 
-### ðŸ§ª Projects
+### 🧪 Projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [SolSOC](https://github.com/luis-troccoli/solsoc) | AI SOC alert triage â€” verdicts, MITRE ATT&CK mapping, noise suppression | Python Â· Splunk Â· Sentinel Â· Wazuh Â· LLMs |
-| [Project Vault](https://github.com/luis-troccoli/project-vault) | Phase 1 â€” Azure security fundamentals lab | Terraform Â· Key Vault Â· RBAC Â· NSG |
-| [Secure Cloud Foundation](https://github.com/luis-troccoli/secure-cloud-foundation) | Phase 2 â€” federated identity & shift-left security | GitHub Actions Â· OIDC Â· Checkov |
-| [FinTech-Guard-OS](https://github.com/luis-troccoli/fintech-guard-os) | Phase 3 â€” modular Azure architecture with FinOps guardrails | Terraform modules Â· Azure Budgets |
-| [FinTech-Guard-Native](https://github.com/luis-troccoli/gcp-fintech-guard-native) | The same baseline, ported to Google Cloud | Terraform Â· Secret Manager Â· Workload Identity Federation |
+| [SolSOC](https://github.com/luis-troccoli/solsoc) | AI SOC alert triage — verdicts, MITRE ATT&CK mapping, noise suppression | Python · Splunk · Sentinel · Wazuh · LLMs |
+| [Project Vault](https://github.com/luis-troccoli/project-vault) | Phase 1 — Azure security fundamentals lab | Terraform · Key Vault · RBAC · NSG |
+| [Secure Cloud Foundation](https://github.com/luis-troccoli/secure-cloud-foundation) | Phase 2 — federated identity & shift-left security | GitHub Actions · OIDC · Checkov |
+| [FinTech-Guard-OS](https://github.com/luis-troccoli/fintech-guard-os) | Phase 3 — modular Azure architecture with FinOps guardrails | Terraform modules · Azure Budgets |
+| [FinTech-Guard-Native](https://github.com/luis-troccoli/gcp-fintech-guard-native) | The same baseline, ported to Google Cloud | Terraform · Secret Manager · Workload Identity Federation |
 | [ChessMate](https://github.com/luis-troccoli/chessmate) | Interactive chess platform with lessons, puzzles, and AI opponents powered by Chesster, a custom TypeScript engine | TypeScript · React · Vite · Node.js |
 
 ---
 
-## ðŸ’» Languages and Tools ðŸ”¨ðŸ”§
+## 💻 Languages and Tools 🔨🔧
 
 **Cloud, IaC & Security**
 
@@ -45,7 +45,7 @@ The design background shows up as infrastructure that's not just secure but revi
 
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
 
-### âœï¸ Random Dev Quote
+### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
